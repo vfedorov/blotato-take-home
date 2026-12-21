@@ -1,0 +1,15 @@
+{
+  "trigger": {
+    "type": "comment",
+    "platform": "instagram",
+    "posts": "all",
+    "equals": "pricing"
+  },
+  "cooldownSeconds": 3600,
+  "steps": [
+    { "type": "reply_comment", "text": "Sent you a DM!" },
+    { "type": "send_dm", "text": "What email address should I use?" },
+    { "type": "wait_for_email", "timeoutHours": 24, "invalidReply": "Please send a valid email address." },
+    { "type": "send_dm", "text": "Here is the pricing link: https://example.com/pricing" }
+  ]
+}
